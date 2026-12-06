@@ -24,6 +24,7 @@ I build data products that people use to make decisions: an AI analyst that answ
 
 | Project | What it shows |
 |---|---|
+| [**Reservoir forecasting on AWS**](https://github.com/jdtrujillo1015/embalses_colombia) · [live dashboard](https://d12u2i9a3oakm0.cloudfront.net) | Daily forecasts for Colombia's largest hydropower reservoir: Lambda ingestion from the XM energy-market API, four time-series models (LSTM, ARMA-GARCH, Holt-Winters, ARIMA) retrained in GitHub Actions via OIDC, and all infrastructure in Terraform for under USD 1 a month. |
 | [**Security reports skill**](https://github.com/jdtrujillo1015/skill-informes-seguridad) | Claude skill that encodes my method for turning public-safety analyses into operational decisions: where, when, who and what to do. |
 
 ## Toolbox
