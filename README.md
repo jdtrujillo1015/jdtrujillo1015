@@ -14,6 +14,12 @@ I build data products that people use to make decisions: an AI analyst that answ
 | [**SISC IA**](https://github.com/jdtrujillo1015/sisc-ia-case-study) (case study) | AI analyst for Medellín's security directors: Claude tool use over DuckDB, hybrid search across police reports since 1999 (BM25 + embeddings, RRF), tables, charts and maps on demand, role-based access, and evaluation-gated releases. Accuracy rose from 48% to 93.5% on a 100-question evaluation at about USD 0.004 per question. |
 | [**Cerebro**](https://github.com/jdtrujillo1015/cerebro-informes-seguridad) | End-to-end R pipeline that produces 28 weekly public-safety reports for Medellín: AWS Athena extraction, harmonization, indicators, geospatial maps and LaTeX PDFs rendered in parallel. |
 
+## Research
+
+| Project | What it shows |
+|---|---|
+| [**Violence escalation index**](https://github.com/jdtrujillo1015/medellin-violence-escalation-index) (MSc thesis) | Two-dimensional spatial index for Medellín: coexistence intensity (PCA over 123 call and citation types on 3,560 H3 hexagons, merged into 291 max-p zones) vs. escalation risk (homicides plus BETO embeddings of injury narratives). Validated against analyst-flagged hotspots, with sensitivity analysis. |
+
 ## Toolbox
 
 - **Languages:** Python · R · SQL
