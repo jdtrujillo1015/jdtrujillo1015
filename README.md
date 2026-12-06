@@ -1,6 +1,6 @@
 # Juan David Trujillo
 
-**Data Scientist · Applied AI · Public-Safety & Financial Analytics**
+**Data Scientist · Applied AI**
 
 I build data products that people use to make decisions: an AI analyst that answers directors' questions with official figures in seconds, and the pipeline that produces a city's weekly security reports. 10+ years turning public-sector and financial data into operational insight.
 
