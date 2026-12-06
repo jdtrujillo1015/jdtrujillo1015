@@ -20,6 +20,12 @@ I build data products that people use to make decisions: an AI analyst that answ
 |---|---|
 | [**Violence escalation index**](https://github.com/jdtrujillo1015/medellin-violence-escalation-index) (MSc thesis) | Two-dimensional spatial index for Medellín: coexistence intensity (PCA over 123 call and citation types on 3,560 H3 hexagons, merged into 291 max-p zones) vs. escalation risk (homicides plus BETO embeddings of injury narratives). Validated against analyst-flagged hotspots, with sensitivity analysis. |
 
+## Other projects
+
+| Project | What it shows |
+|---|---|
+| [**Security reports skill**](https://github.com/jdtrujillo1015/skill-informes-seguridad) | Claude skill that encodes my method for turning public-safety analyses into operational decisions: where, when, who and what to do. |
+
 ## Toolbox
 
 - **Languages:** Python · R · SQL
